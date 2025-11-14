@@ -1,0 +1,60 @@
+{
+  "default": {
+    "description": "Wild Animals Object Detection Dataset with 2,476 images",
+    "citation": "@dataset{wild_animals_2024,\n  title={Wild Animals Object Detection Dataset},\n  year={2024}\n}",
+    "homepage": "",
+    "license": "CC0-1.0",
+    "features": {
+      "image_id": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "image": {
+        "_type": "Image"
+      },
+      "width": {
+        "dtype": "int32",
+        "_type": "Value"
+      },
+      "height": {
+        "dtype": "int32",
+        "_type": "Value"
+      },
+      "objects": {
+        "feature": {
+          "id": {
+            "dtype": "int64",
+            "_type": "Value"
+          },
+          "area": {
+            "dtype": "int64",
+            "_type": "Value"
+          },
+          "bbox": {
+            "feature": {
+              "dtype": "float32",
+              "_type": "Value"
+            },
+            "length": 4,
+            "_type": "Sequence"
+          },
+          "category": {
+            "names": ["monkey", "panda", "wolf"],
+            "_type": "ClassLabel"
+          }
+        },
+        "_type": "Sequence"
+      }
+    },
+    "splits": {
+      "train": {
+        "name": "train",
+        "num_bytes": 0,
+        "num_examples": 2476,
+        "dataset_name": "wild_animals"
+      }
+    },
+    "download_size": 0,
+    "dataset_size": 0
+  }
+}
